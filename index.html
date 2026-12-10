@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trợ Lý AI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="chat-box">
+    <div class="header">
+      <span>Trợ Lý AI</span>
+      <button id="clear-btn" type="button" title="Làm mới cuộc trò chuyện">Xóa chat</button>
+    </div>
+
+    <div id="messages" class="messages">
+      <div class="msg bot">Xin chào! Mình là trợ lý AI. Bạn cần hỗ trợ, giải đáp hay trao đổi chủ đề gì cứ nhắn nhé.</div>
+    </div>
+
+    <form id="chat-form" class="input-area">
+      <input id="message-input" type="text" placeholder="Nhập tin nhắn..." autocomplete="off" />
+      <button type="submit">Gửi</button>
+    </form>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
